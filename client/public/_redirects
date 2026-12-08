@@ -1,6 +1,8 @@
-# Proxy API calls to the EC2 backend so the HTTPS site never calls http:// directly
-/api/*      http://65.2.6.107:5000/api/:splat      200
-/uploads/*  http://65.2.6.107:5000/uploads/:splat  200
+# Proxy API calls to the current EC2 backend
+/api/*      http://15.252.88.197/api/:splat      200
 
-# React Router: serve the app for every other path
-/*      /index.html                     200
+# Proxy uploaded files to the current backend
+/uploads/*  http://15.252.88.197/uploads/:splat  200
+
+# React Router fallback
+/*      /index.html      200
