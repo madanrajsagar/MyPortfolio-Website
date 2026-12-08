@@ -9,6 +9,6 @@
 
 [[redirects]]
   from = "/api/*"
-  to = "http://15.252.88.197/api/projects"
+  to = "http://15.252.88.197/api/"
   status = 200
   force = true
