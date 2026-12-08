@@ -6,3 +6,10 @@
 [build.environment]
   NODE_VERSION = "22"
   VITE_API_URL = "/api"
+
+
+[[redirects]]
+  from = "/api/*"
+  to = "http://15.252.88.197/api/:splat"
+  status = 200
+  force = true
